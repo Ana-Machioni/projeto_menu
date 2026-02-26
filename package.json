@@ -1,0 +1,22 @@
+{
+  "name": "projeto_menu",
+  "version": "1.0.0",
+  "description": "Projeto que ira unificar todos os apps desenvolvidos em sala de aula, para facilitar a consulta do codigo. Eu prometo que irei comentar todos os codigos e revisar os que ja foram feitos para o meu eu do futuro.",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "projeto",
+    "organizaçao",
+    "atençao",
+    "comentarios",
+    "boas",
+    "praticas",
+    "apps"
+  ],
+  "author": "Ana Laura",
+  "license": "ISC",
+  "git-repository": "http://"
+  // chave: valor 
+}
